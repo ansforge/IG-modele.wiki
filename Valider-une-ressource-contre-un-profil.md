@@ -37,4 +37,6 @@ Pour cela, il faudra utiliser l'opération [$validate](https://www.hl7.org/fhir/
 Cette opération peut s'utiliser de deux façons:
 - Via une requête HTTP POST vers ```https://hapi.fhir.org/baseR4/[ResourceType]/$validate?_format=json&_pretty=true``` en remplaçant ResourceType par le nom de la ressource à tester et en mettant l'instance dans le bundle
 - Via l'interface graphique de HAPI ```https://hapi.fhir.org/resource?serverId=home_r4&pretty=false&_summary=&resource=[ResourceType]``` > CRUD Operations > validate
+
+Note : l'url du profil doit être définie dans Resource.meta.profile
  
