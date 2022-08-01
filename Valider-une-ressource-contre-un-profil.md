@@ -28,7 +28,7 @@ Attention : Si vous utilisez ce cas b, assurez-vous que l'ensemble des Structure
 
 Pour exporter une StructureDefinition vers HAPI, il y a deux possibilités:
 - via une requête HTTP POST vers ```https://hapi.fhir.org/baseR4/StructureDefinition``` en mettant la StructureDefinition dans le bundle.
-- via l'interface graphique de HAPI ```https://hapi.fhir.org/resource?serverId=home_r4&pretty=false&_summary=&resource=StructureDefinition``` > CRUD Operations > Create
+- via l'interface graphique de HAPI ```https://hapi.fhir.org/resource?serverId=home_r4&pretty=false&_summary=&resource=StructureDefinition``` > CRUD Operations > Create (Note : limité à 10.000 caractères)
 
 
 # Etape 2 : valider une instance contre un profil
