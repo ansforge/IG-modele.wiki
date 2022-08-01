@@ -1,15 +1,15 @@
-Cette page a pour but d'expliquer comment valider un profil contre une ressource sur HAPI FHIR.
+Cette page a pour but d'expliquer comment valider un profil contre une ressource sur HAPI FHIR. Elle est utile pour:
+- Les développeurs qui veulent tester leurs instances contre un profil
+- Les rédacteurs de specs pour tester leurs profils élaborés à partir de forge ou de fsh
 
-Pour cela, il y a besoin:
-- De la / des StructureDefinition (des profils, des extensions ...) qui indiquent les contraintes
-- Une ou plusieurs instances de ces profils à tester
+Pour tester les profils, il faudra avoir à disposition: 1. la / les StructureDefinition (des profils, des extensions ...) qui indiquent les contraintes, 2. ainsi qu'une ou plusieurs instances de ces profils à tester
 
-
-Il y a deux cas d'usages:
-- Le / les profils sont définis dans un package (url [...]/package.tgz, ex : https://www.hl7.org/fhir/us/core/package.tgz)
-- Le / les profils ne sont pas issus d'un contexte particulier et il y a juste un fichier xml / json à disposition
 
 # Etape 1 : poster les StructureDefinition sur HAPI FHIR
+Les StructureDefinition peuvent être accessibles sous deux formes:
+- Sous forme d'un package, c'est sous cette forme qu'ils sont définis dans le [FHIR REGISTRY](https://registry.fhir.org/) (dans les ImplementationGuide, un package est systématiquement généré à l'adresse [url]/package.tgz, ex : https://www.hl7.org/fhir/us/core/package.tgz)
+- Le / les profils ne sont pas issus d'un contexte particulier et se présentent sous forme d'un ficher xml ou json
+
 
 ## Cas a : à partir d'un package
 Les packages sont très intéressants pour valider les ressources, car ils contiennent l'intégralité des ressources d'un Implementation Guide, et plus particulièrement l'ensemble des StructureDefinition des extensions et des profils.
