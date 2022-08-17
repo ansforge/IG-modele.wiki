@@ -44,3 +44,5 @@ Cette opération peut s'utiliser de deux façons:
 
 
  
+# Ressources supplémentaires :
+- [Documentation officielle : valider une ressource](https://confluence.hl7.org/pages/viewpage.action?pageId=35718864#ProfileTooling-ValidatingResourcesagainstProfiles)
