@@ -5,6 +5,7 @@ https://docs.docker.com/engine/install/
 2. Installer l'image docker HAPI
 
 https://hub.docker.com/r/hapiproject/hapi
+
 Sur mac ou linux : ```docker pull hapiproject/hapi```
 
 3. Lancer le docker container de hapi en appuyant sur le bouton start
