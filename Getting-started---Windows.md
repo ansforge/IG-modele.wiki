@@ -19,10 +19,13 @@ Etape 3. Installer SUSHI
 1. Lancer l'invite de commande (windows > "invite de commande")
 2. Ecrire et lancer la commande `npm install -g fsh-sushi`
 
-Etape 4. Installer JAVA
+Etape 4. Installer les dépendances de l'IG Publisher:
+- JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows
+- Ruby: https://rubyinstaller.org/
+- Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
 
 
-Etape x.
+Etape finale.
 Télécharger le repository [ansforge/FIG_ans-ig-sample](https://github.com/ansforge/FIG_ans-ig-sample) : code > download zip.
 Décompresser le dossier, et le mettre dans un chemin où il n'y a pas d'espace (exemple : C:\Users\nriss\Documents).
 
@@ -32,3 +35,7 @@ Puis:
 
 
 Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer index.html pour démarrer l'IG généré
+
+
+Vous pouvez maintenant commencer à développer votre implementation guide ! :)
+https://build.fhir.org/ig/HL7/fhir-shorthand/reference.html
