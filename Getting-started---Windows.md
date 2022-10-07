@@ -1,7 +1,6 @@
 Prérequis:
 - Avoir les droits administrateur
 
-
 Etape 1. Installer VS CODE
 
 https://code.visualstudio.com/
@@ -21,7 +20,7 @@ Etape 3. Installer SUSHI
 
 Etape 4. Installer les dépendances de l'IG Publisher:
 - JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows (installer, au format .exe)
-- Ruby: https://rubyinstaller.org/
+- Ruby: https://rubyinstaller.org/downloads (with devkit)
 - Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
 
 
@@ -38,4 +37,5 @@ Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer ind
 
 
 Vous pouvez maintenant commencer à développer votre implementation guide ! :)
-https://build.fhir.org/ig/HL7/fhir-shorthand/reference.html
+- Documentation vers FSH : https://build.fhir.org/ig/HL7/fhir-shorthand/reference.html
+- Documentation sur l'IG Publisher : https://confluence.hl7.org/pages/viewpage.action?pageId=35718627#IGPublisherDocumentation-QuickStart
