@@ -20,7 +20,7 @@ Etape 3. Installer SUSHI
 2. Ecrire et lancer la commande `npm install -g fsh-sushi`
 
 Etape 4. Installer les dépendances de l'IG Publisher:
-- JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows
+- JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows (installer, au format .exe)
 - Ruby: https://rubyinstaller.org/
 - Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
 
