@@ -12,6 +12,7 @@ Etape 1. bis (optionnel et recommandé). Installer le plugin VS CODE "FHIR Short
 
 Etape 2. Installer Node JS
 https://nodejs.org/en/
+La case "Automatically install the necessary tools" peut être cochée.
 
 Etape 3. Installer SUSHI
 
@@ -20,7 +21,7 @@ Etape 3. Installer SUSHI
 
 Etape 4. Installer les dépendances de l'IG Publisher:
 - JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows (installer, au format .exe)
-- Ruby: https://rubyinstaller.org/downloads (with devkit)
+- Ruby: https://rubyinstaller.org/downloads (with devkit). Installer le "MSYS2 base installation".
 - Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
 
 
@@ -29,9 +30,10 @@ Télécharger le repository [ansforge/FIG_ans-ig-sample](https://github.com/ansf
 Décompresser le dossier, et le mettre dans un chemin où il n'y a pas d'espace (exemple : C:\Users\nriss\Documents).
 
 Puis:
-- lancer _updatePublisher (taper Y sur l'invite de commande)
-- lancer _genonce
+- lancer _updatePublisher (lancer _updatePublisher.bat dans le bon dossier sur l'invite de commande)
+- lancer _genonce (lancer _genonce.bat dans le bon dossier sur l'invite de commande)
 
+(Erreur offline)
 
 Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer index.html pour démarrer l'IG généré
 
