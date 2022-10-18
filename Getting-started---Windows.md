@@ -33,8 +33,6 @@ Puis:
 - lancer _updatePublisher (lancer _updatePublisher.bat dans le bon dossier sur l'invite de commande)
 - lancer _genonce (lancer _genonce.bat dans le bon dossier sur l'invite de commande)
 
-(Erreur offline)
-
 Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer index.html pour démarrer l'IG généré
 
 
