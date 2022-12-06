@@ -43,3 +43,9 @@ Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer ind
 Vous pouvez maintenant commencer à développer votre implementation guide ! :)
 - Documentation vers FSH : https://build.fhir.org/ig/HL7/fhir-shorthand/reference.html
 - Documentation sur l'IG Publisher : https://confluence.hl7.org/pages/viewpage.action?pageId=35718627#IGPublisherDocumentation-QuickStart
+
+
+
+Autres plugins 
+https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced
+https://marketplace.visualstudio.com/items?itemName=edenlabio.fhir-profiler-tool
