@@ -31,6 +31,10 @@ Décompresser le dossier, et le mettre dans un chemin où il n'y a pas d'espace 
 
 Puis:
 - lancer _updatePublisher (lancer _updatePublisher.bat dans le bon dossier sur l'invite de commande)
+
+Attention! Il ne peut pas y avoir d'espace dans le path du dossier, ce qui peut engendrer des erreurs, notamment avec onedrive.
+
+
 - lancer _genonce (lancer _genonce.bat dans le bon dossier sur l'invite de commande)
 
 Si tout s'est bien passé, le dossier output est apparu, il suffit de lancer index.html pour démarrer l'IG généré
