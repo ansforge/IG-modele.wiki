@@ -5,7 +5,10 @@ Etape 1. Installer VS CODE
 
 https://code.visualstudio.com/
 
-Etape 1. bis (optionnel et recommandé). Installer le plugin VS CODE "FHIR Shorthand"
+Etape 1. bis Installer les plugins VS CODE 
+- [Requis] "FHIR Shorthand"
+- [Optionnel] "Markdown Preview Enhanced"
+- [Optionnel] "Kodjin FHIR Profiler"
 
 1. Lancer vs code
 2. Aller dans le menu extension (les 4 carrés dont un qui se décolle à gauche), chercher et installer "FHIR Shorthand"
@@ -44,8 +47,3 @@ Vous pouvez maintenant commencer à développer votre implementation guide ! :)
 - Documentation vers FSH : https://build.fhir.org/ig/HL7/fhir-shorthand/reference.html
 - Documentation sur l'IG Publisher : https://confluence.hl7.org/pages/viewpage.action?pageId=35718627#IGPublisherDocumentation-QuickStart
 
-
-
-Autres plugins 
-https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced
-https://marketplace.visualstudio.com/items?itemName=edenlabio.fhir-profiler-tool
