@@ -22,14 +22,14 @@ La case "Automatically install the necessary tools" peut être cochée.
 1. Lancer l'invite de commande (windows > "invite de commande")
 2. Ecrire et lancer la commande `npm install -g fsh-sushi`
 
-# Etape 4. Installer les dépendances de l'IG Publisher:
+# Etape 4. Installer les dépendances de l'IG Publisher
 
 - JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows (installer, au format .exe)
 - Ruby: https://rubyinstaller.org/downloads (with devkit). Installer le "MSYS2 base installation".
 - Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
 
 
-# Etape finale.
+# Etape 5. Lancer l'IG Publisher
 
 Télécharger le repository [ansforge/FIG_ans-ig-sample](https://github.com/ansforge/FIG_ans-ig-sample) : code > download zip.
 Décompresser le dossier, et le mettre dans un chemin où il n'y a pas d'espace (exemple : C:\Users\nriss\Documents).
