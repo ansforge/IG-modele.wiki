@@ -1,7 +1,9 @@
 FSH nécessite d'avoir des packages avec snapshot et differential. Il est possible de générer les snapshots dans le FHIR CACHE:
 
 - Installer dotnet sdk : https://dotnet.microsoft.com/en-us/download
-- Lancer la commande dotnet tool install --global Firely.Terminal --version 2.5.0-beta-7
+- Lancer la commande `dotnet tool install --global Firely.Terminal --version 2.5.0-beta-7`
 
 
 Suivre la doc : https://fshschool.org/docs/sushi/running/#structure-definition-is-missing-snapshot-error
+
+- `fhir bake --package hl7.fhir.fr.core`
