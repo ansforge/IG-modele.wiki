@@ -1,3 +1,22 @@
+# Factorisation
+
+Sushi et FSH permettent de factoriser beaucoup d'informations, et de les centraliser afin d'en faciliter l'accès et la gestion.
+Il est recommandé de faire bénéficier au maximum les projets de cette possibilité de centraliser les informations redondantes.
+
+# Statut et version des profils
+
+Dans le cas où les structures-definitions d'un projet sont au même niveau de statut ( Active, draft etc...) , il est recommandé de configurer le statut dans le fichier sushi-config.yaml et de supprimer le paramètre "status" renseigné dans les profils.
+Idem pour la version du profil.
+Le statut et la version des l'ensemble des profils seront renseignées exclusivement dans sushi-config.yaml:
+
+> status: active  
+> version: 1.3 
+
+# Extensions et valueSets
+
+Il est recommandé de classer les extensions et les valueSets source (FSH) dans des sous-répertoires spécifiques, input\fsh\Extensions et input\fsh\ValueSets.
+Les structure-definitions des profils seront placés dans input\fsh.
+
 # Gestion des alias
 
 Les alias sont des variables permettant de définir un raccourci pour une URL ou un OID. 
