@@ -5,8 +5,8 @@ Il est recommandé de faire bénéficier au maximum les projets de cette possibi
 
 # Statut et version des profils
 
-Dans le cas où les structures-definitions d'un projet sont au même niveau de statut ( Active, draft etc...) , il est recommandé de configurer le statut dans le fichier sushi-config.yaml et de supprimer le paramètre "status" renseigné dans les profils.
-Idem pour la version du profil.
+Dans le cas où les structures-definitions d'un projet sont au même niveau de statut ( Active, draft etc...) , il est recommandé de configurer le statut dans le fichier sushi-config.yaml et de supprimer le paramètre "status" renseigné dans les profils.  
+Idem pour la version du profil.  
 Le statut et la version des l'ensemble des profils seront renseignées exclusivement dans sushi-config.yaml:
 
 > status: active  
