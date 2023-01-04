@@ -2,8 +2,7 @@
 
 Les alias sont des variables permettant de définir un raccourci pour une URL ou un OID. 
 
-Par exemple, on peut définir l’alias $phdDevice pour représenter l’URL «$PhdDevice = http://hl7.org/fhir/uv/phd/StructureDefinition/PhdDevice » , puis, l’utiliser de la manière suivante au sein d’un profil FSH :
-
+Par exemple, on peut définir l’alias $phdDevice pour représenter l’URL «http://hl7.org/fhir/uv/phd/StructureDefinition/PhdDevice» , puis, l’utiliser de la manière suivante au sein d’un profil FSH :
 
 > \* device only Reference($PhdDevice)
 
