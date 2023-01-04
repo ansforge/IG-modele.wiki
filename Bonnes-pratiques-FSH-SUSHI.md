@@ -18,3 +18,4 @@ Exemple:
 > Alias: $vitalsigns = http://hl7.org/fhir/StructureDefinition/vitalsigns   
 > Alias: $FrObservationBp = http://interopsante.org/fhir/StructureDefinition/FrObservationBp  
 > Alias: $fr-patient = http://interopsante.org/fhir/StructureDefinition/FrPatient  
+
