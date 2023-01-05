@@ -1,6 +1,6 @@
 # Règles de nommage des ressources de conformité
 
-* name : utiliser le format upper camel case sans espace. Ex : FrPatient
+* name : utiliser le format pascal case sans espace. Ex : FrPatient
 * title : similaire au nom, avec espaces. Ex : Fr Patient
 * id : utiliser le format kebab-case, ex : fr-patient. Cas particulier des SearchParameter : 
 * url : [base]/StructureDefinition/[id] (généré automatiquement par sushi). A noter que le nom de la ressource doit être en upper camel case (même format que le nom des ressources dans FHIR core)
