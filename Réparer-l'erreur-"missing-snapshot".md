@@ -8,6 +8,7 @@ Exemples d'usage :
 
 - `fhir bake --package hl7.fhir.fr.core`
 - `fhir bake --package ans.annuaire.fhir.r4`
+- `fhir bake --package ans.cisis.fhir.r4`
 
 
 
