@@ -8,3 +8,5 @@
 
 Lors de la création d'un IG pour un projet en particulier, il est possible de préfixer l'ensemble des ressources de conformité par le trigramme du projet (ex : "ror-...")
 
+
+L'id de package ne doit pas avoir de majuscule.
