@@ -10,3 +10,8 @@ Lors de la création d'un IG pour un projet en particulier, il est possible de p
 
 
 L'id de package ne doit pas avoir de majuscule.
+
+
+Nom des slices:
+- Prendre l'id de l'extension s'il s'agit d'une extension
+- Sinon, lower camel case
