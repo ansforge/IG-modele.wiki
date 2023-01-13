@@ -15,3 +15,8 @@ L'id de package ne doit pas avoir de majuscule.
 Nom des slices:
 - Prendre l'id de l'extension s'il s'agit d'une extension
 - Sinon, lower camel case
+
+
+
+Documentation :
+- https://confluence.hl7.org/pages/viewpage.action?pageId=35718826#GuidetoDesigningResources-NamingRules&Guidelines
