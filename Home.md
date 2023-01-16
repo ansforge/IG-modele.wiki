@@ -23,3 +23,11 @@ Il est disponible en ligne : https://fshschool.org/
 Ou bien en invite de commande : https://www.npmjs.com/package/gofsh
 
 Par défaut, GoFSH ne traite que les fichiers json. Il va falloir rajouter l'option `goFSH -t json-and-xml .` pour traiter les deux
+
+
+## IG Publisher
+
+
+L'IG publisher est l'outil permettant de générer les pages web de l'implementation guide (usage de jekyll, java, ...)
+Il prend en entrée une arborescence de dossiers / fichiers bien définis, contenant : des pages en markdown, des fichiers fsh, des ressources FHIR au format json ou xml, des images...
+La documentation est disponible ici : https://confluence.hl7.org/display/FHIR/IG+Publisher+Documentation
