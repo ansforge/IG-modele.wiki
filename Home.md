@@ -28,6 +28,7 @@ Par défaut, GoFSH ne traite que les fichiers json. Il va falloir rajouter l'opt
 ## IG Publisher
 
 
-L'IG publisher est l'outil permettant de générer les pages web de l'implementation guide (usage de jekyll, java, ...)
+L'IG publisher est l'outil permettant de générer les pages web de l'implementation guide (usage de jekyll, java, ...).
 Il prend en entrée une arborescence de dossiers / fichiers bien définis, contenant : des pages en markdown, des fichiers fsh, des ressources FHIR au format json ou xml, des images...
+
 La documentation est disponible ici : https://confluence.hl7.org/display/FHIR/IG+Publisher+Documentation
