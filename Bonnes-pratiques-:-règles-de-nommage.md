@@ -22,17 +22,17 @@ Documentation :
 - https://confluence.hl7.org/pages/viewpage.action?pageId=35718826#GuidetoDesigningResources-NamingRules&Guidelines
 
 
-## L'URL canonique
+# L'URL canonique
 
 L'URL canonique est un outil très puissant dans le standard HL7 FHIR, il permet d'identifier de manière unique:
 - chaque implementation guide
 - chaque profil
 
-### URL canonique de l'IG
+## URL canonique de l'IG
 
 L'URL canonique de l'IG permet d'accéder à sa page web, c'est à dire la spécification narrative et technique (ex : https://www.hl7.org/fhir/us/core).
 
-### L'URL canonique des ressources de conformance
+## L'URL canonique des ressources de conformance
 
 A partir de ce lien, il y a une API Rest FHIR, qui permet d'accéder aux ressources de conformité conformément à la FHIR search (https://www.hl7.org/fhir/search.html). On obtient ainsi les url canoniques de chaque profil (ex : http://hl7.org/fhir/us/core/StructureDefinition/us-core-patient).
 L'URL canonique des profils est construite au format : [base]/[ResourceType]/[id] pour qu'elle corresponde à une requête FHIR Search
