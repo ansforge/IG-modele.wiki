@@ -2,6 +2,15 @@ Bienvenue au wiki FHIR de l'ANS !
 
 Celui-ci contient toutes les informations à propos de la modélisation, des outils FSH et IG publisher, ainsi que des tips dans le contexte français.
 
+# A qui est destiné ce wiki ?
+
+Il est destiné à celles et ceux qui utilisent FHIR !
+
+- Les FHIR modelers, qui profilent des ressources
+- Les FHIR implementers, qui développent des APIs
+
+Les experts fonctionnels ont également une plus value à connaître FHIR, la façon de profiler des ressource et de développer les APIs : c'est les personnes qui connaissent le mieux le besoin métier, c'est ceux qui seront le plus à même de juger le travail de modélisation effectué par les experts interopérabilité.
+
 # Outils et vocabulaire 
 
 ## FSH
