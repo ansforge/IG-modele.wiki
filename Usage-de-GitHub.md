@@ -3,7 +3,15 @@ GitHub est une sorte de sharepoint, un repository versionné avec un système de
 Les branches: 
 Un repository (ou répertoire) Github contient une arborescence de branche, permettant d'individualiser le travail de chacun puis de pousser son travail dans la branche de travail commune : typiquement `main`.
 
-# Getting Started
+# Reporter un problème (une issue)
+
+L'onglet issue permet de signaler un problème sur un projet donné.
+
+<img width="1541" alt="image" src="https://user-images.githubusercontent.com/48218773/215773144-31a47623-a853-4a4e-8ba0-ad1d66b29961.png">
+
+L'issue doit contenir un titre, et une description très détaillée avec une proposition de changement.
+
+# Travailler sur un repository
 
 GitHub peut s'utiliser de deux façons :  
 - Via l'application GitHub Desktop
