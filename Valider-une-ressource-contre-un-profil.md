@@ -7,6 +7,9 @@ Cette documentation est destinée aux:
 
 Pour tester les profils, il faudra avoir à disposition: 1. la / les StructureDefinition (des profils, des extensions ...) qui indiquent les contraintes, 2. une ou plusieurs instances de ces profils à tester.
 
+Le serveur HAPI utilise le validateur FHIR. Il est ainsi possible d'utiliser HAPI et l'opération $ validate ou directement le validateur FHIR développé par HL7.
+Lien vers le validateur FHIR : https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator
+
 Les urls définies ci-dessous pointent vers le serveur public d'HAPI, mais cette documentation reste valide sur tous les serveurs HAPI déployés et fonctionne également en local.
 
 
