@@ -29,13 +29,13 @@ Documentation :
 - https://confluence.hl7.org/pages/viewpage.action?pageId=35718826#GuidetoDesigningResources-NamingRules&Guidelines
 
 
-## L'URL canonique
+## Les URL canoniques
 
 L'URL canonique est un outil très puissant dans le standard HL7 FHIR, il permet d'identifier de manière unique:
 - chaque implementation guide
 - chaque profil
 
-### URL canonique de l'IG
+### L'URL canonique de l'IG
 
 L'URL canonique de l'IG permet d'accéder à sa page web, c'est à dire la spécification narrative et technique (ex : https://www.hl7.org/fhir/us/core).
 
@@ -55,14 +55,6 @@ Documentation :
 
 La gestion des dépendances:
 - Il faut toujours utiliser des packages issus du FHIR Package Registry lorsque l'on définit des dépendances. La duplication des fichiers ou la référence par URL est une très mauvaise pratique car on perd tout l'intérêt du versioning
-
-
-
-
-
-
-
-
 
 
 
