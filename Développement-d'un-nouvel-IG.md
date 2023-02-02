@@ -21,6 +21,7 @@ Lors de la création d'un IG, il y a une première phase de paramétrage à effe
 * Rapporter les mêmes modifications dans package-list:
    * package-id, titre, url canonique, introduction descriptive...
 * modifier le paramètre ig dans ig.ini pour qu'il soit de la forme fsh-generated/resources/ImplementationGuide-[package-id].json --> Cette étape est nécessaire, sans cela, il y aura des erreurs.
+* Le fichier input/data/features.yml : mettre à jour le lien vers la github issue
 
 
 # Editer les pages d'un IG
