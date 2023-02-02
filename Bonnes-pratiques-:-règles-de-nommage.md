@@ -51,3 +51,7 @@ Ainsi, l'url canonique d'un profil permet de facilement retrouver la spécificat
 Documentation :
 - https://confluence.hl7.org/pages/viewpage.action?pageId=35718627#IGPublisherDocumentation-CanonicalURL
 - https://confluence.hl7.org/pages/viewpage.action?pageId=81027536#MaintainingaFHIRIGPublication-CanonicalURLs
+
+
+La gestion des dépendances:
+- Il faut toujours utiliser des packages issus du FHIR Package Registry lorsque l'on définit des dépendances. La duplication des fichiers ou la référence par URL est une très mauvaise pratique car on perd tout l'intérêt du versioning
