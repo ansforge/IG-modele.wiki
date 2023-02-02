@@ -3,6 +3,7 @@
 Prérequis:
 * Avoir un [compte GitHub](https://ansforge.github.io/Documentation/pages/docs/github.html)
 * L'associer à l'[organisation ANS](https://ansforge.github.io/Documentation/pages/quick-start/biencommencer.html)
+* Lire la documentation [best practice](https://build.fhir.org/ig/FHIR/ig-guidance/best-practice.html)
 
 Tâche:
 * Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) en utilisant le template ansforge/FIG_ans-ig-sample.
