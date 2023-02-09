@@ -25,10 +25,7 @@ Lors de la création d'un IG, il y a une première phase de paramétrage à effe
 * Le fichier input/data/features.yml : mettre à jour le lien vers la github issue
 
 
-# Développement de l'IG
-
-Le développement de l'IG se fait essentiellement dans le dossier [input](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html#igroot-input).
-
+# Paramétrage du menu de navigation de l'IG
 
 Une des plus importantes parties de l'IG est la document narrative, celle-ci est écrite en [markdown](https://www.markdownguide.org/basic-syntax).
 Ces pages sont à ajouter dans input/pagecontent avec l'extension .md. A noter que ces pages doivent être directement contenues dans le dossier pagecontent et ne peuvent pas avoir d'arborescence de fichiers.
@@ -67,6 +64,11 @@ menu:
       Flux 02: st_flux2.html
   Spécifications fonctionnelles:
 ```
+
+# Développement de l'IG
+
+Le développement de l'IG se fait essentiellement dans le dossier [input](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html#igroot-input).
+
 
 Lien vers quelques exemples :
 https://github.com/HL7/US-Core/blob/master/sushi-config.yaml
