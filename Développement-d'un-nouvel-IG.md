@@ -25,7 +25,10 @@ Lors de la création d'un IG, il y a une première phase de paramétrage à effe
 * Le fichier input/data/features.yml : mettre à jour le lien vers la github issue
 
 
-# Editer les pages d'un IG
+# Développement de l'IG
+
+Le développement de l'IG se fait essentiellement dans le dossier [input](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html#igroot-input).
+
 
 Une des plus importantes parties de l'IG est la document narrative, celle-ci est écrite en [markdown](https://www.markdownguide.org/basic-syntax).
 Ces pages sont à ajouter dans input/pagecontent avec l'extension .md. A noter que ces pages doivent être directement contenues dans le dossier pagecontent et ne peuvent pas avoir d'arborescence de fichiers.
@@ -65,16 +68,6 @@ menu:
   Spécifications fonctionnelles:
 ```
 
-Lien vers la documentation officielle : 
-https://fshschool.org/docs/sushi/configuration/
-
-
 Lien vers quelques exemples :
 https://github.com/HL7/US-Core/blob/master/sushi-config.yaml
 https://github.com/ansforge/FIG_ans-ig-PDSm/blob/main/sushi-config.yaml
-
-Bonnes pratiques:
-https://build.fhir.org/ig/FHIR/ig-guidance/best-practice.html
-
-Documentation sur le folder input : 
-https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html#igroot-input
