@@ -1,6 +1,6 @@
 # Règles de nommage des ressources de conformité
 
-* id : utiliser le format kebab-case, ex : fr-patient. Cas particulier des SearchParameter : 
+* id : utiliser le format kebab-case, ex : fr-patient. (/!\ sur Forge, l'id n'est pas obligatoire, c'est important de le rajouter!)
 * title : similaire au nom, avec espaces. Ex : Fr Patient
 * name : utiliser le format PascalCase sans espace. Ex : FrPatient
 * url : [base]/StructureDefinition/[id] (généré automatiquement par sushi). A noter que le nom de la ressource doit être en upper camel case (même format que le nom des ressources dans FHIR core)
