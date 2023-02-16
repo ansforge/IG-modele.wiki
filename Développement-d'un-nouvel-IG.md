@@ -48,6 +48,8 @@ pages:
             title: Ajout d'un lot de documents
 ```
 
+Pour rédiger les pages, suivre la syntaxe [kramdown](https://kramdown.gettalong.org/syntax.html)
+
 ## La partie menu
 
 La partie menu permet de définir le menu de navigation dans le header. A noter, il faut utiliser l'extension .html.
