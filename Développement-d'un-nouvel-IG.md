@@ -7,7 +7,7 @@ Prérequis:
 
 Tâche:
 * Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) en utilisant le template ansforge/FIG_ans-ig-sample.
-* Le nommer FIG_ans-ig-[nom du volet, idéalement le trigramme]
+* Le nommer FIG_[id du package, cf plus bas]
 * Le laisser en public
 
 L'IG est créé! Il faut maintenant le personnaliser
