@@ -6,9 +6,9 @@ Prérequis:
 * Lire la documentation [best practice](https://build.fhir.org/ig/FHIR/ig-guidance/best-practice.html)
 
 Tâche:
-* Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) en utilisant le template ansforge/FIG_ans-ig-sample.
+* Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) public en utilisant le template ansforge/FIG_ans-ig-sample.
 * Le nommer FIG_[id du package, cf plus bas]
-* Le laisser en public
+* Mettre à jour le README
 
 L'IG est créé! Il faut maintenant le personnaliser
 
