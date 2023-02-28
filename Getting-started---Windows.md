@@ -26,7 +26,7 @@ La case "Automatically install the necessary tools" peut être cochée.
 
 - JAVA JDK: https://www.oracle.com/fr/java/technologies/downloads/#jdk19-windows (installer, au format .exe)
 - Ruby: https://rubyinstaller.org/downloads (with devkit). Installer le "MSYS2 base installation".
-- Jekyll et bundler: lancer l'invite de commande et lancer la commande `gem install jekyll bundler`
+- Jekyll et bundler: lancer l'invite de commande en mode administrateur et lancer la commande `gem install jekyll bundler`
 
 
 # Etape 5. Lancer l'IG Publisher
