@@ -16,7 +16,7 @@ L'IG est créé! Il faut maintenant le personnaliser
 
 Lors de la création d'un IG, il y a une première phase de paramétrage à effectuer. Il faut remplir:
 * Le fichier [sushi-config](https://fshschool.org/docs/sushi/configuration/), avec:
-   * l'id, qui sera également l'id du package, qui doit s'appeler "ans.fhir.fr.[trigramme]"
+   * l'id, qui sera également l'id du package, qui doit s'appeler "ans.fhir.fr.[codeprojet]"
    * l'url canonique, dont le format est encore à déterminer
    * le nom, le titre ...
 * Rapporter les mêmes modifications dans package-list:
