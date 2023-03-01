@@ -11,9 +11,9 @@ Il est destiné à celles et ceux qui utilisent FHIR !
 
 Les experts fonctionnels ont également une plus value à connaître FHIR, la façon de profiler des ressource et de développer les APIs : c'est les personnes qui connaissent le mieux le besoin métier, c'est ceux qui seront le plus à même de juger le travail de modélisation effectué par les experts interopérabilité.
 
-# Où commencer ?
+# Par où commencer ?
 
-1/ Installer les dépendances grâce aux pages Getting started windows ou mac
+1/ Installer les dépendances grâce à la page "Installer les dépendances [Windows/mac]" de ce wiki
 
 2/ Développer un Implementation Guide :
 * Si vous souhaitez créer un Implementation Guide pour publication : suivre la procédure Développement d'un nouvel IG
