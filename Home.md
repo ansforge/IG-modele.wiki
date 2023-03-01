@@ -14,7 +14,8 @@ Les experts fonctionnels ont également une plus value à connaître FHIR, la fa
 # Où commencer ?
 
 1/ Installer les dépendances grâce aux pages Getting started windows ou mac
-2/ 
+
+2/ Développer un Implementation Guide :
 * Si vous souhaitez créer un Implementation Guide pour publication : suivre la procédure Développement d'un nouvel IG
 * Si vous souhaitez modifier un Implementation Guide existant : cloner le GitHub repository désiré
 * Si vous souhaitez tester FSH et les Implementation Guide : cloner le GitHub repository FIG_ans-ig-sample ou téléchargez-le au format zip
