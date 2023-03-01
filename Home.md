@@ -50,3 +50,31 @@ L'IG publisher est l'outil permettant de générer les pages web de l'implementa
 Il prend en entrée une arborescence de dossiers / fichiers bien définis, contenant : des pages en markdown, des fichiers fsh, des ressources FHIR au format json ou xml, des images...
 
 La documentation est disponible ici : https://confluence.hl7.org/display/FHIR/IG+Publisher+Documentation
+
+# Liens utiles
+
+Des exemples d'ImplementationGuide:
+- Us-core https://hl7.org/fhir/us/core/
+    - https://github.com/HL7/US-Core
+- mcode https://build.fhir.org/ig/HL7/fhir-mCODE-ig/ (qui se base sur uscore)
+    - https://github.com/HL7/fhir-mCODE-ig
+- SDC, IG qui définit des profils de la ressource FHIR Questionnaire. Ces profils rajoutent des fonctionnalités de : préremplissage des champs, indiquer un design de formulaire, calcul automatique…)   
+    - http://hl7.org/fhir/uv/sdc/index.html
+
+
+Les éditeurs de profils :
+- FSH (Grammaire de définition de profils)
+    - https://fshschool.org/
+    - https://build.fhir.org/ig/HL7/fhir-shorthand/
+ 
+- Forge (définition de profils via interface graphique)
+    - https://simplifier.net/forge
+ 
+ 
+ 
+Autres :
+- IG publisher documentation (officiel HL7):
+    - https://confluence.hl7.org/display/FHIR/IG+Publisher+Documentation
+- Doc CQL (langage d'expression FHIR, permettant par ex de décrire le calcul de l'IMC) :
+    - https://build.fhir.org/ig/HL7/cqf-measures/using-cql.html
+    - https://cql.hl7.org/
