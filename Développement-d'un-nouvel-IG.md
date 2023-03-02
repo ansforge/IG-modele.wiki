@@ -7,7 +7,7 @@ Prérequis:
 
 Tâche:
 * Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) public en utilisant le template ansforge/FIG_ans-ig-sample.
-* Le nommer FIG_[id du package, cf plus bas]
+* Nommer le repository pour qu'il soit facilement retrouvé et compréhensible par n'importe qui : Descriptif, lisible, cohérent, contextuel, extensible, réutilisable, bref. Il doit être préfixé par "FIG-"[...]. Exemple : FIG-partage-de-documents-de-sante-fhir
 * Mettre à jour le README
 
 L'IG est créé! Il faut maintenant le personnaliser
