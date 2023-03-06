@@ -48,6 +48,8 @@ L'outil HL7 IG Publisher, combiné avec sushi, gère automatiquement certaines r
 
 Ainsi, l'url canonique d'un profil permet de facilement retrouver la spécification d'où elle est issue de manière très efficace et claire.
 
+A noter le ResourceType doit respecter la même casse et le même nom que les ResourceName FHIR.
+
 Documentation :
 - https://confluence.hl7.org/pages/viewpage.action?pageId=35718627#IGPublisherDocumentation-CanonicalURL
 - https://confluence.hl7.org/pages/viewpage.action?pageId=81027536#MaintainingaFHIRIGPublication-CanonicalURLs
