@@ -21,7 +21,7 @@ L'id de package ne doit pas avoir de majuscule.
 
 Nom des slices:
 - Prendre l'id de l'extension s'il s'agit d'une extension
-- Sinon, lower camel case
+- Sinon, lowerCamelCase
 
 
 
