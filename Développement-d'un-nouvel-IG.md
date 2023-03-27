@@ -7,8 +7,8 @@ Prérequis:
 
 Tâche:
 * Créer un [nouveau repository](https://github.com/organizations/ansforge/repositories/new) public en utilisant le template ansforge/FIG_ans-ig-sample.
-* Nommer le repository pour qu'il soit facilement retrouvé et compréhensible par n'importe qui : Descriptif, lisible, cohérent, contextuel, extensible, réutilisable, bref. Il doit être préfixé par "FIG-"[...]. Exemple : FIG-partage-de-documents-de-sante-fhir
-* Mettre à jour le README
+* Nommer le repository pour qu'il soit facilement retrouvé et compréhensible par n'importe qui : Descriptif, lisible, cohérent, contextuel, extensible, réutilisable, bref. Il doit être préfixé par "IG-"[...]. Exemple : IG-fhir-partage-de-documents-de-sante. N'hésitez pas à demander avis à la team interop :)
+* Mettre à jour le README selon le template proposé
 
 L'IG est créé! Il faut maintenant le personnaliser
 
@@ -17,7 +17,7 @@ L'IG est créé! Il faut maintenant le personnaliser
 Lors de la création d'un IG, il y a une première phase de paramétrage à effectuer. Il faut remplir:
 * Le fichier [sushi-config](https://fshschool.org/docs/sushi/configuration/), avec:
    * l'id, qui sera également l'id du package, qui doit s'appeler "ans.fhir.fr.[codeprojet]"
-   * l'url canonique, dont le format est encore à déterminer
+   * l'url canonique, au format https://interop.esante.gouv.fr/ig/fhir/[codeprojet], avec [codeprojet] identique à celui du package id et en minuscule
    * le nom, le titre ...
 * Rapporter les mêmes modifications dans package-list:
    * package-id, titre, url canonique, introduction descriptive...
