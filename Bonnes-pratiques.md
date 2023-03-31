@@ -38,6 +38,7 @@ L'URL canonique est un outil très puissant dans le standard HL7 FHIR, il permet
 ### L'URL canonique de l'IG
 
 L'URL canonique de l'IG permet d'accéder à sa page web, c'est à dire la spécification narrative et technique (ex : https://www.hl7.org/fhir/us/core).
+Dans le cas des IG de l'ANS, l'url canonique est https://interop.esante.gouv.fr/ig/fhir/[code]
 
 ### L'URL canonique des ressources de conformance
 
