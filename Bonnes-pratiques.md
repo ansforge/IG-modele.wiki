@@ -82,7 +82,7 @@ Idem pour la version du profil.
 Le statut et la version des l'ensemble des profils seront renseignées exclusivement dans sushi-config.yaml:
 
 > status: active  
-> version: 1.3 
+> version: 0.1.3 (utiliser le semver) 
 
 ## Extensions et ValueSets
 
