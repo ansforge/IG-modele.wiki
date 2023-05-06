@@ -1,4 +1,4 @@
-[WIKI bientôt remplacé par un IG FHIR]
+[DOCUMENTATION OBSOLETE] La documentation est maintenant au format IG! https://interop.esante.gouv.fr/ig/documentation
 
 Bienvenue au wiki FHIR de l'ANS !
 
