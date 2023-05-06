@@ -1,3 +1,5 @@
+[DOCUMENTATION OBSOLETE] La documentation est maintenant au format IG! https://interop.esante.gouv.fr/ig/documentation
+
 # Règles de nommage des ressources de conformité
 
 * id : utiliser le format kebab-case, ex : fr-patient. (/!\ sur Forge, l'id n'est pas obligatoire, c'est important de le rajouter!)
