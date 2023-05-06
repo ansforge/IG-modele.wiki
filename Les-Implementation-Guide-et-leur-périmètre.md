@@ -1,3 +1,5 @@
+[DOCUMENTATION OBSOLETE] La documentation est maintenant au format IG! https://interop.esante.gouv.fr/ig/documentation
+
 Selon la documentation FHIR, un Implementation Guide contient un ensemble cohérent de ressources de conformité pour répondre à une problématique particulière.
 
 Un implementation guide, c'est un ensemble cohérent regroupant une page web et une ressource FHIR. Il contient également de manière systématique un package, versionné, contenant l'ensemble des ressources de conformité.
