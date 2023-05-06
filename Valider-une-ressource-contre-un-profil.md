@@ -1,3 +1,5 @@
+[DOCUMENTATION OBSOLETE] La documentation est maintenant au format IG! https://interop.esante.gouv.fr/ig/documentation
+
 Cette page a pour but d'expliquer comment valider qu'une instance de ressource est conforme à un profil sur HAPI FHIR. Elle est particulièrement utile lors de la phase de modélisation de nouveaux profils, ou lors de la création d'exemples.
 Pour les tests sur les profils français éprouvés, il est préférable de privilégier l'espace de tests [gazelle](https://interop.esante.gouv.fr/).
 
